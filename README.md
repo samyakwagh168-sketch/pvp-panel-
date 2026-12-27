@@ -24,6 +24,7 @@ A simple and modern panel starter project.
 
 Run this command on your VPS:
 
+THIS IS ALL IN ONE COMMAND
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/samyakwagh168-sketch/Pvp-panel/main/install.sh)
 ```
@@ -85,7 +86,3 @@ Pvp-panel/
 ## 📜 License
 
 MIT License
-
-insta with all in one command :
-```bash <(curl -fsSL https://raw.githubusercontent.com/samyakwagh168-sketch/Pvp-panel/main/install.sh)
-```
